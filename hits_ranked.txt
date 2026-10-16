@@ -1,0 +1,180 @@
+number        score  why
+01610099999   98     x5run+50 pairs5+15 trip3+15 uniq3+10 dom+8
+01612111112   97     x5run+50 pairs4+12 trip3+15 uniq2+12 dom+8
+01619199999   97     x5run+50 pairs4+12 trip3+15 uniq2+12 dom+8
+01610199999   95     x5run+50 pairs4+12 trip3+15 uniq3+10 dom+8
+01642111112   95     x5run+50 pairs4+12 trip3+15 uniq3+10 dom+8
+01689099999   95     x5run+50 pairs4+12 trip3+15 uniq3+10 dom+8
+01640111113   93     x5run+50 pairs4+12 trip3+15 uniq4+8 dom+8
+01609100001   77     x4run+28 pairs3+9 trip2+10 pal6+9 lead0+3 uniq3+10 dom+8
+01650100001   74     x4run+28 pairs3+9 trip2+10 pal6+9 uniq3+10 dom+8
+01600200001   71     x4run+28 pairs4+12 trip2+10 lead0+3 uniq3+10 dom+8
+01601100002   71     x4run+28 pairs4+12 trip2+10 lead0+3 uniq3+10 dom+8
+01632100001   71     x4run+28 pairs3+9 trip2+10 pal6+9 seq4+7 uniq4+8
+01633100001   69     x4run+28 pairs4+12 trip2+10 pal6+9 uniq3+10
+01641100001   69     x4run+28 pairs4+12 trip2+10 pal6+9 uniq3+10
+01601200001   68     x4run+28 pairs3+9 trip2+10 lead0+3 uniq3+10 dom+8
+01611199998   68     x4run+28 pairs5+15 trip3+15 uniq3+10
+01641111001   68     x4run+28 pairs4+12 trip2+10 uniq3+10 dom+8
+01690099998   68     x4run+28 pairs4+12 trip2+10 uniq3+10 dom+8
+01608100002   66     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8 dom+8
+01608200001   66     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8 dom+8
+01609100002   66     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8 dom+8
+01609199998   66     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8 dom+8
+01614100001   66     x4run+28 pairs3+9 trip2+10 pal6+9 uniq3+10
+01647100001   64     x4run+28 pairs3+9 trip2+10 pal6+9 uniq4+8
+01673100001   64     x4run+28 pairs3+9 trip2+10 pal6+9 uniq4+8
+01687100001   64     x4run+28 pairs3+9 trip2+10 pal6+9 uniq4+8
+01640200001   63     x4run+28 pairs3+9 trip2+10 uniq4+8 dom+8
+01604099998   58     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8
+01605099998   58     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8
+01606099998   58     x4run+28 pairs3+9 trip2+10 lead0+3 uniq4+8
+01610099998   58     x4run+28 pairs4+12 trip2+10 uniq4+8
+01620099998   58     x4run+28 pairs4+12 trip2+10 uniq4+8
+01641199998   58     x4run+28 pairs4+12 trip2+10 uniq4+8
+01644099998   58     x4run+28 pairs4+12 trip2+10 uniq4+8
+01644200001   58     x4run+28 pairs4+12 trip2+10 uniq4+8
+01602199998   56     x4run+28 pairs3+9 trip2+10 lead0+3 uniq5+6
+01604199998   56     x4run+28 pairs3+9 trip2+10 lead0+3 uniq5+6
+01605199998   56     x4run+28 pairs3+9 trip2+10 lead0+3 uniq5+6
+01615199998   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01616199998   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01617200001   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01618200001   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01641200001   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01642100002   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01648099998   55     x4run+28 pairs3+9 trip2+10 uniq4+8
+01612099998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01613099998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01616099998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01621099998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01623199998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01640199998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01641099998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01643100002   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01645100002   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01646100002   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01646199998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01647099998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01647100002   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01647200001   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01648200001   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01660199998   53     x4run+28 pairs3+9 trip2+10 uniq5+6
+01610111001   46     x3run+12 pairs3+9 trip1+5 uniq2+12 dom+8
+01618111001   44     x3run+12 pairs3+9 trip1+5 uniq3+10 dom+8
+01600111002   42     x3run+12 pairs4+12 trip1+5 lead0+3 uniq3+10
+01621110999   42     x3run+12 pairs4+12 trip2+10 uniq4+8
+01626111555   42     x3run+12 pairs4+12 trip2+10 uniq4+8
+01634111555   42     x3run+12 pairs4+12 trip2+10 uniq4+8
+01638111555   42     x3run+12 pairs4+12 trip2+10 uniq4+8
+01640111555   42     x3run+12 pairs4+12 trip2+10 uniq4+8
+01607111001   39     x3run+12 pairs3+9 trip1+5 lead0+3 uniq3+10
+01608111001   39     x3run+12 pairs3+9 trip1+5 lead0+3 uniq3+10
+01609111001   39     x3run+12 pairs3+9 trip1+5 lead0+3 uniq3+10
+01644111001   39     x3run+12 pairs4+12 trip1+5 uniq3+10
+01601110998   37     x3run+12 pairs3+9 trip1+5 lead0+3 uniq4+8
+01602110999   37     x3run+12 pairs3+9 trip1+5 lead0+3 uniq4+8
+01603110999   37     x3run+12 pairs3+9 trip1+5 lead0+3 uniq4+8
+01604111002   37     x3run+12 pairs3+9 trip1+5 lead0+3 uniq4+8
+01606110999   37     x3run+12 pairs3+9 trip1+5 lead0+3 uniq4+8
+01607111002   37     x3run+12 pairs3+9 trip1+5 lead0+3 uniq4+8
+01610111002   36     x3run+12 pairs3+9 trip1+5 uniq3+10
+01620111002   36     x3run+12 pairs3+9 trip1+5 uniq3+10
+01640111001   36     x3run+12 pairs3+9 trip1+5 uniq3+10
+01690111001   36     x3run+12 pairs3+9 trip1+5 uniq3+10
+01613111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01614110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01616110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01616111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01617110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01617111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01618110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01619111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01620110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01625111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01626111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01627111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01629111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01636111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01638111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01639111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01640110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01640111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01642111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01643111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01645111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01646111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01647111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01648111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01649110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01650110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01660110999   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01675111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01680111002   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01682111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01685111001   34     x3run+12 pairs3+9 trip1+5 uniq4+8
+01623110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01632110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01634110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01634111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01635111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01636111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01637110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01638110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01646110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01646111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01647110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01647111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01648110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01648111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01649111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01685110999   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01686111002   32     x3run+12 pairs3+9 trip1+5 uniq5+6
+01609100198   27     x2run+4 pairs1+3 pal6+9 lead0+3 uniq4+8
+01601100198   21     x2run+4 pairs2+6 lead0+3 uniq4+8
+01608110998   21     x2run+4 pairs2+6 lead0+3 uniq4+8
+01609110998   21     x2run+4 pairs2+6 lead0+3 uniq4+8
+01616100200   21     x2run+4 pairs2+6 end00+3 uniq4+8
+01623100200   21     x2run+4 pairs2+6 end00+3 uniq4+8
+01627100200   21     x2run+4 pairs2+6 end00+3 uniq4+8
+01672100200   21     x2run+4 pairs2+6 end00+3 uniq4+8
+01606110998   19     x2run+4 pairs2+6 lead0+3 uniq5+6
+01607110998   19     x2run+4 pairs2+6 lead0+3 uniq5+6
+01637100200   19     x2run+4 pairs2+6 end00+3 uniq5+6
+01644110998   19     x2run+4 pairs3+9 uniq5+6
+01686100200   19     x2run+4 pairs2+6 end00+3 uniq5+6
+01608100198   18     x2run+4 pairs1+3 lead0+3 uniq4+8
+01610110998   18     x2run+4 pairs2+6 uniq4+8
+01618110998   18     x2run+4 pairs2+6 uniq4+8
+01619110998   18     x2run+4 pairs2+6 uniq4+8
+01689110998   18     x2run+4 pairs2+6 uniq4+8
+01603100198   16     x2run+4 pairs1+3 lead0+3 uniq5+6
+01614110998   16     x2run+4 pairs2+6 uniq5+6
+01616110998   16     x2run+4 pairs2+6 uniq5+6
+01621100198   16     x2run+4 pairs2+6 uniq5+6
+01631100198   16     x2run+4 pairs2+6 uniq5+6
+01633100198   16     x2run+4 pairs2+6 uniq5+6
+01640110998   16     x2run+4 pairs2+6 uniq5+6
+01648110998   16     x2run+4 pairs2+6 uniq5+6
+01650110998   16     x2run+4 pairs2+6 uniq5+6
+01610100198   15     x2run+4 pairs1+3 uniq4+8
+01618100198   15     x2run+4 pairs1+3 uniq4+8
+01626110998   14     x2run+4 pairs2+6 uniq6+4
+01632110998   14     x2run+4 pairs2+6 uniq6+4
+01636110998   14     x2run+4 pairs2+6 uniq6+4
+01642110998   14     x2run+4 pairs2+6 uniq6+4
+01645110998   14     x2run+4 pairs2+6 uniq6+4
+01647110998   14     x2run+4 pairs2+6 uniq6+4
+01673110998   14     x2run+4 pairs2+6 uniq6+4
+01614100198   13     x2run+4 pairs1+3 uniq5+6
+01615100198   13     x2run+4 pairs1+3 uniq5+6
+01616100198   13     x2run+4 pairs1+3 uniq5+6
+01638100198   13     x2run+4 pairs1+3 uniq5+6
+01623100198   11     x2run+4 pairs1+3 uniq6+4
+01626100198   11     x2run+4 pairs1+3 uniq6+4
+01627100198   11     x2run+4 pairs1+3 uniq6+4
+01634100198   11     x2run+4 pairs1+3 uniq6+4
+01636100198   11     x2run+4 pairs1+3 uniq6+4
+01642100198   11     x2run+4 pairs1+3 uniq6+4
+01643100198   11     x2run+4 pairs1+3 uniq6+4
+01646100198   11     x2run+4 pairs1+3 uniq6+4
